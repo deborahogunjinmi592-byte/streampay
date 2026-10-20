@@ -19,6 +19,8 @@ import os
 import re
 import sys
 
+import utils.transport
+import utils.session
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 DOC = sys.argv[1] if len(sys.argv) > 1 else os.path.join(ROOT, "docs", "WHITEPAPER.md")
 
