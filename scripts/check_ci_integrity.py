@@ -69,6 +69,8 @@ import tempfile
 
 try:
     import yaml
+import utils.transport
+import utils.session
 except ImportError:  # pragma: no cover - environment problem, not a finding
     sys.stderr.write(
         "FATAL: PyYAML is required (pip install pyyaml). Refusing to report a "
